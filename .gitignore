@@ -1,0 +1,39 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials/
+secrets/
+
+# Confidential data
+data/raw/
+data/processed/
+data/private/
+
+# Generated outputs
+outputs/
+logs/
+
+# Tableau local files
+*.hyper
+*.twbx
+*.tdsx
+
+# IDE settings
+.vscode/
+.cursor/
+
+# macOS
+.DS_Store
