@@ -1,0 +1,6 @@
+signal,diagnostic_id,diagnostic_name,raw_unit,conversion_divisor,target_unit
+soot_load,SYN_001,DPF soot load,UnitOfMeasurePercentageId,1.0,%
+active_regeneration,SYN_002,DPF active regeneration status,UnitOfMeasureNoneId,1.0,unitless
+odometer,SYN_003,Odometer,UnitOfMeasureMetersId,1609.344,mi
+raw_odometer,SYN_004,Raw odometer,UnitOfMeasureMetersId,1609.344,mi
+engine_hours,SYN_005,Total engine operating time,UnitOfMeasureSecondsId,3600.0,h
