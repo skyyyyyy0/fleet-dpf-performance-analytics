@@ -82,7 +82,7 @@ def convert_to_raw_format(
         )
         .reset_index(drop=True)
     )
-    
+
 def apply_irregular_sampling(
     raw: pd.DataFrame,
     seed: int = RANDOM_SEED,
@@ -380,7 +380,7 @@ def inject_soot_oscillation(
         ],
         ignore_index=True,
     )
-    
+
 def inject_duplicates_and_shuffle(
     raw: pd.DataFrame,
     seed: int = RANDOM_SEED,
